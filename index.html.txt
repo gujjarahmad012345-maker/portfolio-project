@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html >
+  <head> 
+    <meta charset=UTF-8>
+    <title>My Portfolio</title> 
+    <link rel=stylesheet href=styles.css>
+  </head>
+<body>
+ <section id="welcome-section">
+  <h1>My Portfolio</h1>
+
+  <p>Welcome to my portgolio</p>
+  </section> 
+  
+  <section id=projects>
+    <div class="project-tile"> </div>  
+    <article> 
+      <h4>this is my portfolio</h4>
+      <p> My first HTML project</p>
+      
+        </article>
+     <a href="#projects"  > </a>
+     </section> 
+
+     <nav  id=navbar>
+      <a href="#projects" id="profile-link"  target=_blank>Contact me </a>
+      </nav>
+  
+   </body>
+
+
+
+   </html>

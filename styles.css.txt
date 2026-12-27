@@ -1,0 +1,9 @@
+@media (max-width:768px){
+  #projects{
+   justify-content:center;
+  }
+}
+#navbar{
+  position:fixed;
+  top:0px;
+}
