@@ -1,8 +1,13 @@
-body{
-  text-align:center;
- background-color: #f8fafc;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  line-height: 1.6;
+  padding: 40px 15px;
 }
-
+#navbar{
+  text-align:center;
+}
 
 @media (max-width:768px){
   #projects{
