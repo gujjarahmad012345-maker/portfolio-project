@@ -4,11 +4,13 @@ body {
   color: #f8fafc;
   line-height: 1.6;
   padding: 40px 15px;
-  margin-top:40%;
+  margin-top:10%;
+  margin-left:5%;
   }
 
 #navbar{
- justify-content:center;
+  margin-left:5%;
+  justify-content:center;
 }
 
 @media (max-width:768px){
