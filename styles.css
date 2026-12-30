@@ -3,12 +3,12 @@ body {
   background: linear-gradient(135deg, #0f172a, #1e293b);
   color: #f8fafc;
   line-height: 1.6;
-  margin-top:10%;
-    margin-right:5%;
+  margin-top:15px;
+    margin-right:15%;
   }
 
 #navbar{
-  margin-right:5%;
+  margin-right:15%;
   justify-content:center;
 }
 
