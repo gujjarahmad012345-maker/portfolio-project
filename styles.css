@@ -1,3 +1,9 @@
+body{
+  text-align:center;
+ background-color: #f8fafc;
+}
+
+
 @media (max-width:768px){
   #projects{
    justify-content:center;
