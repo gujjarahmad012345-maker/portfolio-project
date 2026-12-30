@@ -5,12 +5,12 @@ body {
   color: #f8fafc;
   line-height: 1.6;
   margin-top:55px;
-    margin-right:155px;
+    padding-right:155px;
   text-align:center;
   }
 
 #navbar{
-    margin-right:155px;
+       padding-right:155px;
   text-align:center;
   }
 
